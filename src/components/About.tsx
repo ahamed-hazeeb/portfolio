@@ -13,45 +13,43 @@ export default function About() {
             About Me
           </h2>
 
-         <div className="grid md:grid-cols-2 gap-12 items-center">
-  <div className="text-left">
-    <p className="text-lg text-slate-600 mb-6 leading-relaxed">
-      I&#39;m a final-year B.Tech student in Software Technology with a strong
-      passion for software engineering, artificial intelligence, and building
-      solutions that solve real-world problems.
-    </p>
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div className="text-left">
+              <p className="text-lg text-slate-600 mb-6 leading-relaxed">
+                I&#39;m a final-year B.Tech student in Software Technology with a strong
+                passion for software engineering, artificial intelligence, and building
+                solutions that solve real-world problems.
+              </p>
 
-    <p className="text-lg text-slate-600 mb-6 leading-relaxed">
-      I have hands-on experience in full-stack development, machine learning,
-      and cloud-based applications through academic projects and professional
-      internship experience. My technical expertise includes Python, C#,
-      ASP.NET Core, React, React Native, Node.js, SQL, and AI/ML technologies,
-      enabling me to develop scalable applications from concept to deployment.
-    </p>
+              <p className="text-lg text-slate-600 mb-6 leading-relaxed">
+                I have hands-on experience in full-stack development, machine learning,
+                and cloud-based applications through academic projects and professional
+                internship experience. My technical expertise includes Python, C#,
+                ASP.NET Core, React, React Native, Node.js, SQL, and AI/ML technologies,
+                enabling me to develop scalable applications from concept to deployment.
+              </p>
 
-    <p className="text-lg text-slate-600 mb-6 leading-relaxed">
-      I enjoy combining modern software engineering practices with AI to create
-      intelligent, user-focused applications. Whether it&#39;s developing web
-      APIs, mobile applications, or machine learning solutions, I strive to
-      write clean, maintainable code and continuously expand my technical
-      skills.
-    </p>
+              <p className="text-lg text-slate-600 mb-6 leading-relaxed">
+                I enjoy combining modern software engineering practices with AI to create
+                intelligent, user-focused applications. Whether it&#39;s developing web
+                APIs, mobile applications, or machine learning solutions, I strive to
+                write clean, maintainable code and continuously expand my technical
+                skills.
+              </p>
 
-    <p className="text-lg text-slate-600 mb-8 leading-relaxed">
-      I&#39;m currently seeking opportunities as a Software Engineer or AI/ML
-      Engineer where I can contribute to impactful projects, collaborate with
-      talented teams, and continue growing as a technology professional.
-    </p>
+              <p className="text-lg text-slate-600 mb-8 leading-relaxed">
+                I&#39;m currently seeking opportunities as a Software Engineer or AI/ML
+                Engineer where I can contribute to impactful projects, collaborate with
+                talented teams, and continue growing as a technology professional.
+              </p>
 
-    <Button
-      className="bg-gradient-to-r from-teal-500 to-blue-500 hover:from-teal-600 hover:to-blue-600 text-white px-6 py-3 font-semibold transition-all duration-300 hover:scale-105"
-      onClick={() => window.open("#", "_blank")}
-    >
-      Download Resume
-    </Button>
-  </div>
-</div>
-          
+              <Button
+                className="bg-gradient-to-r from-teal-500 to-blue-500 hover:from-teal-600 hover:to-blue-600 text-white px-6 py-3 font-semibold transition-all duration-300 hover:scale-105"
+                onClick={() => window.open("#", "_blank")}
+              >
+                Download Resume
+              </Button>
+            </div>
 
             <div className="relative">
               <div className="w-full h-80 bg-gradient-to-br from-slate-100 to-slate-200 rounded-2xl flex items-center justify-center">

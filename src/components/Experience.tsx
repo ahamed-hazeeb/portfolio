@@ -6,7 +6,7 @@ const experiences = [
   {
     title: "AI/ML Engineer Intern",
     company: "Discovery Partners LLC",
-    period: "June 2024 - Present",
+    period: "June 2024 - June 2025",
     description:
       "Developing cutting-edge AI/ML features and contributing to full-stack applications that automate business processes and improve operational efficiency.",
     highlights: [

@@ -15,7 +15,7 @@ const Footer = () => {
 
           <div className="flex justify-center gap-6 mb-8">
             <a
-              href="https://linkedin.com/in/yourprofile"
+              href="http://www.linkedin.com/in/ahamed-hazeeb-902782146"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
@@ -24,7 +24,7 @@ const Footer = () => {
               <LinkedinIcon className="w-5 h-5" />
             </a>
             <a
-              href="https://github.com/yourusername"
+              href="https://github.com/ahamed-hazeeb"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub"
@@ -33,7 +33,7 @@ const Footer = () => {
               <GithubIcon className="w-5 h-5" />
             </a>
             <a
-              href="mailto:your.email@example.com"
+              href="mailto:hazeebmarikar@gmail.com"
               aria-label="Email"
               className="w-12 h-12 bg-slate-800 rounded-full flex items-center justify-center hover:bg-teal-500 transition-colors duration-300"
             >

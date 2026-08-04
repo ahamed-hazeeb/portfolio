@@ -43,12 +43,12 @@ export default function About() {
                 talented teams, and continue growing as a technology professional.
               </p>
 
-              <Button
+            {/*  <Button
                 className="bg-gradient-to-r from-teal-500 to-blue-500 hover:from-teal-600 hover:to-blue-600 text-white px-6 py-3 font-semibold transition-all duration-300 hover:scale-105"
                 onClick={() => window.open("#", "_blank")}
               >
                 Download Resume
-              </Button>
+              </Button>*/}
             </div>
 
             <div className="relative">

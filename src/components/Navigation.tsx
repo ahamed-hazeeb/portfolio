@@ -65,13 +65,13 @@ const Navigation = () => {
                 {item.label}
               </button>
             ))}
-            <Button
+          {/*  <Button
               size="sm"
               className="bg-gradient-to-r from-teal-500 to-blue-500 hover:from-teal-600 hover:to-blue-600 text-white"
               onClick={() => window.open("/resume.pdf", "_blank")}
             >
               Resume
-            </Button>
+            </Button>  */}
           </div>
 
           {/* Mobile Menu Toggle Button */}
@@ -113,15 +113,16 @@ const Navigation = () => {
                 {item.label}
               </button>
             ))}
-            <div className="px-4 py-2">
-              <Button
+             {/* <div className="px-4 py-2">
+            <Button
                 size="sm"
                 className="w-full bg-gradient-to-r from-teal-500 to-blue-500 hover:from-teal-600 hover:to-blue-600 text-white"
                 onClick={() => window.open("/resume.pdf", "_blank")}
               >
                 Download Resume
-              </Button>
-            </div>
+              </Button> 
+          
+            </div>     */}
           </div>
         )}
       </div>

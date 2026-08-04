@@ -117,13 +117,13 @@ const Hero = () => {
             >
               View My Work
             </Button>
-            <Button
+           {/* <Button
               variant="outline"
               size="lg"
               className="border-slate-400 text-slate-300 hover:bg-slate-800 hover:text-white px-8 py-3 text-lg font-semibold transition-all duration-300"
             >
               Download Resume
-            </Button>
+            </Button>*/}
           </motion.div>
         </div>
       </div>

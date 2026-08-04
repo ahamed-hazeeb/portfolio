@@ -48,8 +48,8 @@ const Contact = () => {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-12">
-            {/* Contact Form */}
+          <div className="grid md:grid-cols-3 gap-1">
+            {/* Contact Form 
             <div>
               <form onSubmit={handleSubmit} className="space-y-6">
                 <div>
@@ -114,7 +114,7 @@ const Contact = () => {
                 </Button>
               </form>
             </div>
-
+*/}
             {/* Contact Info */}
             <div className="flex flex-col justify-center">
               <div className="bg-slate-50 rounded-2xl p-8">
@@ -126,10 +126,10 @@ const Contact = () => {
                   <div>
                     <h4 className="font-semibold text-slate-700 mb-2">Email</h4>
                     <a
-                      href="mailto:your.email@example.com"
+                      href="mailto:hazeebmarikar@gmail.com"
                       className="text-teal-600 hover:text-teal-700 transition-colors"
                     >
-                      your.email@example.com
+                      hazeebmarikar@gmail.com
                     </a>
                   </div>
 
@@ -151,7 +151,7 @@ const Contact = () => {
                         className="border-slate-300 hover:bg-slate-100 flex items-center"
                         onClick={() =>
                           window.open(
-                            "https://linkedin.com/in/yourprofile",
+                            "http://www.linkedin.com/in/ahamed-hazeeb-902782146",
                             "_blank"
                           )
                         }
@@ -165,7 +165,7 @@ const Contact = () => {
                         className="border-slate-300 hover:bg-slate-100 flex items-center"
                         onClick={() =>
                           window.open(
-                            "https://github.com/yourusername",
+                            "https://github.com/ahamed-hazeeb",
                             "_blank"
                           )
                         }

@@ -23,23 +23,25 @@ const projects = [
       "AI Budgeting",
     ],
     image: Personal,
-    github: "https://github.com/yourusername/finance-manager",
+    github: "https://github.com/ahamed-hazeeb/BudgetBuddy-Backend",
     demo: "#",
   },
+  
   {
-    title: "Invoice Automation Backend",
+    title: "Inventory Management System",
     description:
-      "AI-enhanced invoice processing system with Next.js frontend/backend, AWS SAM & Lambda for scalable data workflows, integrating RAG.",
+      "ASP.NET MVC inventory management app for stock tracking and product management, with dynamic order status tracking, responsive DataTables-powered views, and full CRUD operations.",
     technologies: [
-      "Next.js",
-      "Node.js",
-      "AWS SAM",
-      "MySQL",
-      "RAG",
-      "Microservices",
+      "ASP.NET MVC",
+      "C#",
+      "Razor Pages",
+      "SQL Server",
+      "Bootstrap",
+      "jQuery",
+      "DataTables",
     ],
     image: Invoice,
-    github: "https://github.com/yourusername/invoice-automation",
+    github: "https://github.com/ahamed-hazeeb/InventoryManagementSystem",
     demo: "#",
   },
   {
@@ -48,7 +50,7 @@ const projects = [
       "Web-based student record management platform using MVC PHP, AJAX, and JSON with role-based authentication for admins.",
     technologies: ["PHP", "MVC", "AJAX", "JSON", "Authentication"],
     image: Student,
-    github: "#",
+    github: "https://github.com/ahamed-hazeeb/student_register",
     demo: "#",
   },
   {
@@ -57,7 +59,7 @@ const projects = [
       "Desktop application in C# with MS SQL for managing orders, inventory, and billing, featuring optimized queries and reporting.",
     technologies: ["C#", "MS SQL", "Desktop UI", "Reporting"],
     image: Cafe,
-    github: "#",
+    github: "https://github.com/ahamed-hazeeb/Vcafe_project",
     demo: "#",
   },
 ];

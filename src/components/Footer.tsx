@@ -15,7 +15,7 @@ const Footer = () => {
 
           <div className="flex justify-center gap-6 mb-8">
             <a
-              href="http://www.linkedin.com/in/ahamed-hazeeb-902782146"
+              href="https://www.linkedin.com/in/ahamed-hazeeb-902782146"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"

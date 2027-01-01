@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, Variants } from "framer-motion";
+import { motion, type Variants } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { GithubIcon } from "lucide-react";
 import Image from "next/image";
@@ -24,7 +24,6 @@ const projects = [
     ],
     image: Personal,
     github: "https://github.com/ahamed-hazeeb/BudgetBuddy-Backend",
-    demo: "#",
   },
   
   {
@@ -42,7 +41,6 @@ const projects = [
     ],
     image: Invoice,
     github: "https://github.com/ahamed-hazeeb/InventoryManagementSystem",
-    demo: "#",
   },
   {
     title: "Student Register System",
@@ -51,7 +49,6 @@ const projects = [
     technologies: ["PHP", "MVC", "AJAX", "JSON", "Authentication"],
     image: Student,
     github: "https://github.com/ahamed-hazeeb/student_register",
-    demo: "#",
   },
   {
     title: "Cafe Management Desktop App",
@@ -60,7 +57,6 @@ const projects = [
     technologies: ["C#", "MS SQL", "Desktop UI", "Reporting"],
     image: Cafe,
     github: "https://github.com/ahamed-hazeeb/Vcafe_project",
-    demo: "#",
   },
 ];
 
@@ -145,30 +141,16 @@ const Projects = () => {
 
                   <div className="flex gap-3 mt-auto">
                     <Button
+                      asChild
                       variant="outline"
                       size="sm"
                       className="flex-1 border-slate-300 hover:bg-slate-50 flex items-center"
-                      onClick={() =>
-                        project.github !== "#" &&
-                        window.open(project.github, "_blank")
-                      }
                       aria-label={`View code for ${project.title}`}
-                      disabled={project.github === "#"}
                     >
-                      <GithubIcon className="w-4 h-4 mr-2" />
-                      Code
-                    </Button>
-                    <Button
-                      size="sm"
-                      className="flex-1 bg-gradient-to-r from-teal-500 to-blue-500 hover:from-teal-600 hover:to-blue-600 text-white flex items-center justify-center"
-                      onClick={() =>
-                        project.demo !== "#" &&
-                        window.open(project.demo, "_blank")
-                      }
-                      aria-label={`View live demo of ${project.title}`}
-                      disabled={project.demo === "#"}
-                    >
-                      Live Demo
+                      <a href={project.github} target="_blank" rel="noopener noreferrer">
+                        <GithubIcon className="w-4 h-4 mr-2" />
+                        Code
+                      </a>
                     </Button>
                   </div>
                 </div>
@@ -181,11 +163,11 @@ const Projects = () => {
               variant="outline"
               size="lg"
               className="border-slate-300 text-slate-700 hover:bg-slate-50 px-8 py-3 font-semibold"
-              onClick={() => {
-                /* optionally route to /projects or show more */
-              }}
+              asChild
             >
-              View All Projects
+              <a href="https://github.com/ahamed-hazeeb?tab=repositories" target="_blank" rel="noopener noreferrer">
+                View All Projects
+              </a>
             </Button>
           </div>
         </div>

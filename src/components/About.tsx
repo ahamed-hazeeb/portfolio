@@ -1,6 +1,3 @@
-"use client";
-
-import { Button } from "@/components/ui/button";
 import Image from "next/image";
 import Professional from "../app/img/Professional_headshot.jpg";
 
@@ -16,7 +13,7 @@ export default function About() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="text-left">
               <p className="text-lg text-slate-600 mb-6 leading-relaxed">
-                I&#39;m a final-year B.Tech student in Software Technology with a strong
+                I&#39;m a B.Tech graduate in Software Technology from the University of Vocational Technology with a strong
                 passion for software engineering, artificial intelligence, and building
                 solutions that solve real-world problems.
               </p>
@@ -42,20 +39,13 @@ export default function About() {
                 Engineer where I can contribute to impactful projects, collaborate with
                 talented teams, and continue growing as a technology professional.
               </p>
-
-            {/*  <Button
-                className="bg-gradient-to-r from-teal-500 to-blue-500 hover:from-teal-600 hover:to-blue-600 text-white px-6 py-3 font-semibold transition-all duration-300 hover:scale-105"
-                onClick={() => window.open("#", "_blank")}
-              >
-                Download Resume
-              </Button>*/}
             </div>
 
             <div className="relative">
               <div className="w-full h-80 bg-gradient-to-br from-slate-100 to-slate-200 rounded-2xl flex items-center justify-center">
                 <Image
                   src={Professional}
-                  alt="Professional headshot placeholder"
+                  alt="Hazeeb Marikar"
                   width={400}
                   height={320}
                   className="w-full h-full object-cover rounded-2xl"

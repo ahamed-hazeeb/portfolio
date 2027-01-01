@@ -1,10 +1,16 @@
 import "./globals.css";
 import type { Metadata } from "next";
-import { Toaster } from "sonner";
 
 export const metadata: Metadata = {
-  title: "My Portfolio",
-  description: "Portfolio website built with Next.js",
+  title: "Hazeeb Marikar | Software Developer & AI/ML",
+  description:
+    "Hazeeb Marikar's portfolio showcasing software development, AI/ML, cloud applications, and full-stack projects.",
+  openGraph: {
+    title: "Hazeeb Marikar | Software Developer & AI/ML",
+    description:
+      "Explore my software projects, technical skills, and professional experience.",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
@@ -14,11 +20,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body>
-        {children}
-        <Toaster richColors position="top-center" />{" "}
-        {/* Enables global toasts */}
-      </body>
+      <body>{children}</body>
     </html>
   );
 }
